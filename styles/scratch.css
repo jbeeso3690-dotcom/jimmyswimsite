@@ -1,7 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap');
 /* Scratch page styles, written independently of the Bootstrap theme. */
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin:0; background:#f1f7fb; color:#132f4c; font-family:Arial, sans-serif; line-height:1.6; font-size:18px; }
+body { margin:0; background:#f1f7fb; color:#132f4c; font-family:"Nunito Sans", sans-serif; line-height:1.6; font-size:18px; }
 .wrap { width:min(1080px, 90%); margin:auto; }
 .masthead { background:#062d55; color:white; padding:64px 0 32px; }
 .kicker,.eyebrow { font-size:.78rem; font-weight:bold; letter-spacing:.13em; color:#0870bb; }
@@ -22,3 +23,5 @@ li { margin:8px 0; }
 .button { display:inline-block; background:#075a9c; color:white; padding:12px 20px; border-radius:5px; }
 .footer { background:#062d55; color:white; padding:28px 0; }
 @media(max-width:700px) { .grid { grid-template-columns:1fr; } .masthead { padding-top:42px; } .tableau { height:650px; } }
+
+h1, h2 { font-family:"Barlow Condensed", sans-serif; font-weight:800; letter-spacing:.01em; }

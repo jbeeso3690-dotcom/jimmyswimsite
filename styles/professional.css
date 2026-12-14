@@ -1,5 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap');
 :root { --bs-primary:#075ca8; --bs-primary-rgb:7,92,168; }
-body { color:#172f4b; font-family:Arial,sans-serif; line-height:1.65; }
+body { color:#172f4b; font-family:"Nunito Sans",sans-serif; line-height:1.65; }
 a { color:#075ca8; }
 .navbar a { text-decoration:none; }
 .hero { background:#062b52; color:white; }
