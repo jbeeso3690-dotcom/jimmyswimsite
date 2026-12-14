@@ -1,0 +1,11 @@
+:root { --bs-primary:#075ca8; --bs-primary-rgb:7,92,168; }
+body { color:#172f4b; font-family:Arial,sans-serif; line-height:1.65; }
+a { color:#075ca8; }
+.navbar a { text-decoration:none; }
+.hero { background:#062b52; color:white; }
+.hero h1,.resume h1 { font-size:clamp(3rem,7vw,5.25rem); font-weight:700; letter-spacing:-.035em; }
+.hero .lead { max-width:650px; }
+.eyebrow { font-size:.8rem; letter-spacing:.14em; font-weight:700; color:#a9d9f4; }
+h2 { font-size:2rem; font-weight:700; }
+h3 { font-size:1.25rem; font-weight:700; }
+.resume { max-width:1000px; }

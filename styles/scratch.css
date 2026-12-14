@@ -1,0 +1,24 @@
+/* Scratch page styles, written independently of the Bootstrap theme. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:#f1f7fb; color:#132f4c; font-family:Arial, sans-serif; line-height:1.6; font-size:18px; }
+.wrap { width:min(1080px, 90%); margin:auto; }
+.masthead { background:#062d55; color:white; padding:64px 0 32px; }
+.kicker,.eyebrow { font-size:.78rem; font-weight:bold; letter-spacing:.13em; color:#0870bb; }
+.kicker { color:#9ed4f4; }
+h1 { font-size:clamp(3rem,8vw,6rem); line-height:1; margin:16px 0; }
+h2 { font-size:clamp(2rem,4vw,3rem); line-height:1.1; margin:0 0 20px; }
+.intro { max-width:650px; font-size:1.2rem; }
+nav { display:flex; flex-wrap:wrap; gap:20px; margin-top:36px; }
+nav a,.footer a { color:white; }
+a { color:#075a9c; }
+.section { padding:60px 0; border-bottom:1px solid #bad0df; scroll-margin-top:20px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+.grid img { width:100%; height:auto; border-radius:12px; }
+li { margin:8px 0; }
+.video { position:relative; padding-top:56.25%; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.tableau { width:100%; height:750px; border:0; background:white; }
+.button { display:inline-block; background:#075a9c; color:white; padding:12px 20px; border-radius:5px; }
+.footer { background:#062d55; color:white; padding:28px 0; }
+@media(max-width:700px) { .grid { grid-template-columns:1fr; } .masthead { padding-top:42px; } .tableau { height:650px; } }

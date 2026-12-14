@@ -1,0 +1,8 @@
+/* Practice template based on the positioning lesson. */
+body { background: #888; font-family: Verdana, sans-serif; }
+.common { position: absolute; background: #ccc; border: 2px solid white; }
+.header { top: 5px; left: 5px; right: 5px; height: 100px; z-index: 2; }
+.left-menu { top: 114px; left: 5px; width: 100px; bottom: 39px; z-index: 1; }
+.main-body { top: 114px; left: 114px; right: 114px; bottom: 39px; overflow: auto; }
+.right-menu { top: 114px; right: 5px; width: 100px; bottom: 39px; }
+.footer { bottom: 5px; left: 5px; right: 5px; height: 25px; text-align: center; }

@@ -1,0 +1,32 @@
+/* Shared styles: selectors, type, color and the box model. */
+body { margin: 0; background-color: #eaf1f8; color: #172d49; font-family: Arial, sans-serif; font-size: 18px; }
+.header { background-color: #002e5d; color: white; padding: 30px 7%; text-align: left; }
+.header h1 { font-size: 2.3em; margin: 0; }
+.header p { margin-bottom: 0; }
+.navigation { background-color: #c9def3; padding: 15px 7%; border-bottom: 2px solid #1d5c98; }
+a { color: #07559c; font-weight: bold; text-decoration: underline; }
+a:hover { color: #003568; }
+.content { background-color: white; max-width: 900px; margin: 25px auto; padding: 24px; border: 1px solid #b5c9dd; }
+.content img { max-width: 100%; height: auto; border: 3px solid #9bbbd9; }
+h2 { color: #003f7b; }
+li { margin: 8px 0; }
+.footer { position: relative; background-color: #002e5d; color: white; padding: 20px 7%; text-align: center; }
+@media (max-width: 600px) { .content { margin: 14px; padding: 18px; } }
+
+/* Additional examples from the chapter 24 and 25 tutorial descriptions. */
+a:visited { color: #5a3d82; }
+.navigation a:visited, .back-to-top:visited { color: #07559c; }
+.emphasis { color: #003f7b; }
+.pool-image { float: right; width: 45%; margin: 0 0 18px 22px; }
+.content::after { content: ""; display: block; clear: both; }
+.header { position: relative; background-image: url("../images/pool.svg"); background-position: right center; background-repeat: no-repeat; background-size: 170px auto; }
+.header::after { content: "BYU"; position: absolute; top: 12px; right: 14px; color: #ffffff; background: #002e5d; padding: 4px 8px; }
+.back-to-top { position: fixed; right: 14px; bottom: 14px; z-index: 10; background: white; border: 1px solid #1d5c98; padding: 10px; }
+@media (max-width: 600px) { .pool-image { float: none; width: 100%; margin: 0 0 15px; } }
+
+@media (max-width: 600px) { .header { background-image: none; } }
+
+/* Box model practice: border, inside spacing, and outside spacing. */
+.box-border { border: 2px solid #1d5c98; }
+.box-padding { border: 2px solid #1d5c98; padding: 12px; }
+.box-margin { border: 2px solid #1d5c98; padding: 12px; margin: 24px 12px; }

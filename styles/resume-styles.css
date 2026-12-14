@@ -1,0 +1,13 @@
+/* Adapts the template to a working sample resume. */
+.resume-header { background: #002e5d; color: white; }
+.resume-header img { margin: 15px; }
+.subheader { float: right; padding: 18px; }
+.subheader a { color: white; }
+.resume-left { padding-top: 15px; }
+.resume-main { padding: 10px; background: white; }
+.resume-right { padding: 8px; box-sizing: border-box; }
+.resume-footer { position: fixed; padding-top: 6px; box-sizing: border-box; font-size: 12px; }
+@media (max-width: 600px) {
+  .common { position: static; display: block; width: auto; height: auto; margin: 5px; padding: 10px; }
+  .resume-header img { margin: 0; max-width: 35%; }
+}
